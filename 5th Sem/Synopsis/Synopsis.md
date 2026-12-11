@@ -1,6 +1,10 @@
 # Synopsis Format
+- Frontpage
+- Performa
+- Guide's resume (signed with date)
+- Guide's ID (aadhaar/pan signed with date)
 - Title Page
-- Table of Contents
+- Index / Table of Content
 - 1 Introduction
     - 1.1 Background
     - 1.2 Objectives
@@ -27,7 +31,7 @@
     - 3.1 Basic Modules
     - 3.2 Database Design
         - 3.2.1 Schema Design
-        - 3.2.2 Data Integrity and Constraints
+        - 3.2.2 Data Integrity and Constraintse
         - 3.2.3 Data Dictionary
     - 3.3 Procedural Design
         - 3.3.1 Flow Charts
